@@ -1,5 +1,3 @@
-DROP DATABASE IF EXISTS HeThongQuanLyThuVien;
-
 CREATE DATABASE IF NOT EXISTS HeThongQuanLyThuVien
 	CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
     
@@ -171,8 +169,3 @@ INSERT INTO theLoai (maTheLoai, tenTheLoai) VALUES
 ('TL0053', 'Sách tham khảo'),
 ('TL0054', 'Sách giáo khoa'),
 ('TL0055', 'Sách chuyên khảo');
-
-CREATE INDEX idex_ten_sach ON sach(tenSach);
-CREATE INDEX idex_ten_sinh_vien ON sinhVien(ten);
-CREATE INDEX idex_tac_gia_ten ON tacGia(ten);
-CREATE INDEX idex_phieu_muon ON phieuMuon(maSinhVien);
